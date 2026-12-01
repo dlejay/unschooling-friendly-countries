@@ -235,7 +235,7 @@ A jurisdiction is treated as _unschooling-friendly_ where:
 | **✓** | [Vatican City](Countries/Vatican-City.md)                                         |
 | **✗** | [Venezuela](Countries/Venezuela.md)                                               |
 | **✗** | [Vietnam](Countries/Vietnam.md)                                                   |
-| **~** | [Yemen](Countries/Yemen/README.md)                                                |
+| **✗** | [Yemen](Countries/Yemen/README.md)                                                |
 | **✗** | [Zambia](Countries/Zambia.md)                                                     |
 | **✓** | [Zimbabwe](Countries/Zimbabwe.md)                                                 |
 
