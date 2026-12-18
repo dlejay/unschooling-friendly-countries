@@ -7,7 +7,7 @@
 | __✓__ | [Jubaland](Jubaland.md) |
 | __✗__ | [North East](North-East.md) |
 | __✗__ | [Puntland](Puntland.md) |
-| __✓__ | [South West](South-West.md) |
+| __✗__ | [South West](South-West.md) |
 
 ## Federal framework
 
