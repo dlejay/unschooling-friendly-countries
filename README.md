@@ -4,11 +4,13 @@
 
 In this list, an _unschooling-friendly jurisdiction_ is a territory with autonomous competence to set its own education-law rules. This may be a sovereign state, constituent country, federal state, canton, province, autonomous region, dependency, or another self-governing territory.
 
-A jurisdiction is treated as _unschooling-friendly_ where:
+A jurisdiction is treated as _unschooling-friendly_ where :
 
 1. Home education is open to all ;
 2. It can be started at will : parents can begin home education whenever they choose, without their choice being subject to initial approval ;
 3. It can be interest-driven.
+
+By default, every jurisdiction is deemed _unschooling-friendly_, unless there is proof that one of the criteria is not met.
 
 ## List of jurisdictions
 
