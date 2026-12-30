@@ -42,7 +42,7 @@ By default, every jurisdiction is deemed _unschooling-friendly_, unless there is
 | **✗** | [Bermuda](Countries/Bermuda.md)                                                   |
 | **✓** | [Bhutan](Countries/Bhutan.md)                                                     |
 | **✗** | [Bolivia](Countries/Bolivia.md)                                                   |
-| **✗** | [Bosnia and Herzegovina](Countries/Bosnia-Herzegoniva.md)                         |
+| **✗** | [Bosnia and Herzegovina](Countries/Bosnia-Herzegovina.md)                         |
 | **✓** | [Botswana](Countries/Botswana.md)                                                 |
 | **✗** | [Brazil](Countries/Brazil.md)                                                     |
 | **✗** | [British Virgin Islands](Countries/British-Virgin-Islands.md)                     |
