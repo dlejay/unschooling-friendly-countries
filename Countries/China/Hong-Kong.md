@@ -1,6 +1,7 @@
 ---
 last_reviewed: 2026-08-12
 home_education_open_to_all: yes
+can_start_at_will: no
 ---
 
 # Unschooling in Hong Kong
