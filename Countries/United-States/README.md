@@ -2,7 +2,7 @@
 
 ## Context
 
-The United-States is a federal country in which homeschooling laws
+The United States is a federal country in which homeschooling laws
 are decided in each individual State.
 
 ## List of States

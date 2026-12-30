@@ -7,4 +7,4 @@
 
 ## Context
 
-The French Republic admits two territories that are autonomous with regards to primary and secundary education : French Polynesia and New Caledonia.
+The French Republic admits two territories that are autonomous with regards to primary and secondary education : French Polynesia and New Caledonia.
