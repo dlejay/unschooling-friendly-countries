@@ -10,7 +10,7 @@ are decided in each individual State.
 |       | State                               |
 | ----- | ----------------------------------- |
 | **✓** | [Alaska](Alaska.md)                 |
-| **✗** | [Alabama](Alabama.md)               |
+| **✓** | [Alabama](Alabama.md)               |
 | **✓** | [Arkansas](Arkansas.md)             |
 | **✓** | [Arizona](Arizona.md)               |
 | **✗** | [California](California.md)         |
