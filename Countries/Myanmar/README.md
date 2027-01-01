@@ -10,7 +10,7 @@
 | __✓__ | [Myanmar National Democratic Alliance Army (MNDAA)-administered areas](MNDAA.md) |
 | __✗__ | [National Democratic Alliance Army (NDAA)-administered areas](NDAA.md) |
 | __✓__ | [National Unity Government (NUG)-administered areas](NUG.md) |
-| __✓__ | [New Mon State](Mon.md) |
+| __✓__ | [New Mon State Party (NMSP)-administered areas](NMSP.md) |
 | __✓__ | [Pa-O National Liberation Army (PNLA)-controlled areas](PNLA.md) |
 | __✗__ | [Pa-O Self-Administered Zone](Pa-O.md) |
 | __✗__ | [Republic of the Union of Myanmar](Republic_of_the_Union_of_Myanmar.md) |

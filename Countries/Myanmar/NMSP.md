@@ -5,7 +5,7 @@ can_start_at_will: yes
 can_be_interest-driven: yes
 ---
 
-# Unschooling in Myanmar – New Mon State
+# Unschooling in Myanmar – areas under the control of the New Mon State Party
 
 ## Compulsory education
 
